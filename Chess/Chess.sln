@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChessLogic", "ChessLogic\ChessLogic.csproj", "{F03F680B-B1EC-417A-97B5-E00F0663DF82}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChessUI", "ChessUI\ChessUI.csproj", "{1E708905-AE8E-41A8-ACA9-8534CFD69F6A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Commons", "Commons\Commons.csproj", "{C2D1C6C6-6F1A-4708-ABCA-14F71B57F880}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F03F680B-B1EC-417A-97B5-E00F0663DF82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F03F680B-B1EC-417A-97B5-E00F0663DF82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F03F680B-B1EC-417A-97B5-E00F0663DF82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F03F680B-B1EC-417A-97B5-E00F0663DF82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E708905-AE8E-41A8-ACA9-8534CFD69F6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E708905-AE8E-41A8-ACA9-8534CFD69F6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E708905-AE8E-41A8-ACA9-8534CFD69F6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E708905-AE8E-41A8-ACA9-8534CFD69F6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2D1C6C6-6F1A-4708-ABCA-14F71B57F880}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2D1C6C6-6F1A-4708-ABCA-14F71B57F880}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2D1C6C6-6F1A-4708-ABCA-14F71B57F880}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2D1C6C6-6F1A-4708-ABCA-14F71B57F880}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8F11FA12-CFAF-4764-A798-936F7FD6A553}
+	EndGlobalSection
+EndGlobal
